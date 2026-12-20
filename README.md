@@ -23,7 +23,7 @@ Early-stage planning. This repository currently contains the project overview; n
 ## Links
 
 - [Hyperloop Finance](https://hyperloop-fi.xyz)
-- [Hyperloop Awakening](https://github.com/hyperloop-finance/awakening-core)
+- [Hyperloop Awakening smart contracts](https://github.com/hyperloop-finance/awakening-contracts)
 - [Hyperloop Option Market](https://github.com/hyperloop-finance/hyperloop-option-market)
 - [Robinhood Chain documentation — architecture reference](https://docs.robinhood.com/chain/)
 
